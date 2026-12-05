@@ -77,6 +77,7 @@ Nora Farag (نورا فراج)
 
 ## Project Files
 
+- [Shoppy Toys links hub](https://shoppy-toys-links.coyopossum16.chatgpt.site/)
 - [Shoppy Toys project website](https://sites.google.com/view/shoppy-toys/%D8%A7%D9%84%D8%B1%D8%A6%D9%8A%D8%B3%D9%8A%D8%A9)
 - [Latest brand and marketing presentation (v10)](Shoppy_Toys_Presentation_v10.pdf)
 - [Earlier brand and marketing presentation](Shoppy_Toys_Ready.pdf)
