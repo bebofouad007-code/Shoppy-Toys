@@ -53,16 +53,33 @@ The project follows SOSTAC: Situation, Objectives, Strategy, Tactics, Action, an
 | Return on ad spend (ROAS) | Ad-attributed order revenue ÷ ad spend | Monthly |
 | Engagement rate | Interactions ÷ impressions × 100 | Weekly |
 
-Proposed targets include increasing store sales by 20% within three months of launch, adding 5,000 targeted followers within four months, reaching 90% customer satisfaction within six months, keeping returns below 5% and reducing cost per order by 10% within three months, and reaching a 15% repeat-purchase rate within six months.
+Proposed targets include increasing store sales by 20% within three months of starting the plan, adding 300 targeted followers within three months, reaching 90% customer satisfaction within six months, keeping returns below 5% and reducing cost per order by 10% within three months, and reaching a 15% repeat-purchase rate within six months.
+
+### Organic Facebook baseline and month-three targets
+
+The baseline covers 3 November–2 December 2026, following the paid Facebook awareness campaign. The targets are proposed and reviewed monthly.
+
+| Metric | 30-day organic baseline | Month-three target |
+| --- | --- | --- |
+| Store sales | Order-log baseline | +20% |
+| Viewers | 135 | 500 |
+| Views | 537 | 1,500 |
+| Page visits | 58 | 150 |
+| Interactions | 5 | 30 |
+| Link clicks | 1 | 20 |
+| New conversations | 2 | 10 |
+| Response rate | 100% | At least 95% |
+| Net monthly followers | −3 | +100 |
 
 ## Instructor
 
-Name pending confirmation.
+Nora Farag (نورا فراج)
 
 ## Project Files
 
 - [Shoppy Toys project website](https://sites.google.com/view/shoppy-toys/%D8%A7%D9%84%D8%B1%D8%A6%D9%8A%D8%B3%D9%8A%D8%A9)
-- [Brand and marketing presentation with the SOSTAC plan](Shoppy_Toys_Ready.pdf)
+- [Latest brand and marketing presentation (v10)](Shoppy_Toys_Presentation_v10.pdf)
+- [Earlier brand and marketing presentation](Shoppy_Toys_Ready.pdf)
 - [Competitive analysis workbook](Shoppy_Toys_Competitive_Analysis.xlsx)
 - [Logo presentation](Shoppy_Toys_Logo.pdf)
 - [Mascot presentation](Shoppy_Toys_Mascot_Presentation_Compressed.pdf)
