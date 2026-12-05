@@ -83,3 +83,10 @@ Nora Farag (نورا فراج)
 - [Competitive analysis workbook](Shoppy_Toys_Competitive_Analysis.xlsx)
 - [Logo presentation](Shoppy_Toys_Logo.pdf)
 - [Mascot presentation](Shoppy_Toys_Mascot_Presentation_Compressed.pdf)
+
+### Project Videos
+
+- [Shoppy Toys video 1](videos/Shoppy_Toys_2026-11-30_11-07-51_PM.mp4)
+- [Shoppy Toys video 2](videos/Shoppy_Toys_2026-11-30_11-08-16_PM.mp4)
+- [Shoppy Toys video 3](videos/Shoppy_Toys_2026-11-30_11-08-18_PM.mp4)
+- [Shoppy Toys video 4](videos/Shoppy_Toys_2026-11-30_11-08-20_PM.mp4)
