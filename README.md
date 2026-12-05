@@ -1,13 +1,68 @@
+# Shoppy Toys
+
+**DEPI Digital Marketing graduation project**
+
 ## Project Name
+
 Shoppy Toys
 
 ## Project Idea
-Shoppy Toys is a digital marketing project for an online toy store that helps parents choose age-appropriate toys supporting children's learning, creativity, and development. The project aims to build brand awareness and reach potential customers through a website and social media content.
+
+Shoppy Toys is a digital marketing project for an Egyptian online toy store. It helps parents choose age-appropriate toys that support children's learning, creativity, and development. The marketing plan uses the website and social media content to build brand awareness and reach potential customers.
 
 ## Team Members
+
 1. Abanoub Fouad Zaki Ebrahim — Team Leader
 2. Amira Ezzat Kamal Hefeda
 3. Aml Soliman Mahmoud El Nemr
 4. Ahmed Wagdy Hussein Abdel Fattah
 5. Amira Abd Elmajed Abd Elhakim Hagag
 6. Radwa Adel Mohamed Abdelmaksod
+
+## Work Plan
+
+The project follows SOSTAC: Situation, Objectives, Strategy, Tactics, Action, and Control. The team analyzes the market, competitors, and customer needs, sets SMART objectives, defines its audience and positioning, and translates the strategy into a content and channel plan.
+
+| Proposed 90-day rollout | Timing | Deliverable |
+| --- | --- | --- |
+| Preparation | Weeks 1–2 | Confirm products, prices, shipping, and policies. Complete product pages and set up measurement. |
+| Launch | Weeks 3–4 | Publish the first content cycle and log customer inquiries and orders. |
+| Optimization | Month 2 | Test content and messaging, improve product pages, and document performance. |
+| Scaling | Month 3 | Increase investment in the best-performing content or ads where operating capacity allows. |
+
+## Roles & Responsibilities
+
+| Team member | Responsibility in the project presentation |
+| --- | --- |
+| Amira Ezzat Kamal Hefeda | Brand owner and marketing lead. Opens the presentation and introduces the project and situation analysis. |
+| Amira Abd Elmajed Abd Elhakim Hagag | Presents the SMART objectives. |
+| Aml Soliman Mahmoud El Nemr | Presents the marketing strategy, including segmentation, targeting, and positioning. |
+| Radwa Adel Mohamed Abdelmaksod | Co-presents tactics and the action plan. |
+| Ahmed Wagdy Hussein Abdel Fattah | Co-presents tactics and the action plan. |
+| Abanoub Fouad Zaki Ebrahim | Leads the team, presents the Control stage, and closes the presentation. |
+
+## KPIs
+
+| KPI | Measurement | Review frequency |
+| --- | --- | --- |
+| Completed orders | Count of completed orders in the order log | Weekly |
+| Facebook ad reach | Unique people reached, as reported by Meta | Weekly |
+| Cost per order (CPA) | Ad spend ÷ orders attributed to ads | Weekly |
+| Messages and inquiries | Inbound messages and inquiries during the campaign | Monthly |
+| Store conversion rate | Completed orders ÷ store visits × 100 | Weekly |
+| Return on ad spend (ROAS) | Ad-attributed order revenue ÷ ad spend | Monthly |
+| Engagement rate | Interactions ÷ impressions × 100 | Weekly |
+
+Proposed targets include increasing store sales by 20% within three months of launch, adding 5,000 targeted followers within four months, reaching 90% customer satisfaction within six months, keeping returns below 5% and reducing cost per order by 10% within three months, and reaching a 15% repeat-purchase rate within six months.
+
+## Instructor
+
+Name pending confirmation.
+
+## Project Files
+
+- [Shoppy Toys project website](https://sites.google.com/view/shoppy-toys/%D8%A7%D9%84%D8%B1%D8%A6%D9%8A%D8%B3%D9%8A%D8%A9)
+- [Brand and marketing presentation with the SOSTAC plan](Shoppy_Toys_Ready.pdf)
+- [Competitive analysis workbook](Shoppy_Toys_Competitive_Analysis.xlsx)
+- [Logo presentation](Shoppy_Toys_Logo.pdf)
+- [Mascot presentation](Shoppy_Toys_Mascot_Presentation_Compressed.pdf)
